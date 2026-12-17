@@ -1,7 +1,5 @@
 # TripCast — 旅行計画・天気変化通知アプリ
 
-[日本語版 README](./README.ja.md)
-
 旅行先の天気や大気質を確認し、旅行日程を管理できるAndroid向けアプリです。旅行計画の登録時に取得した天気情報と、その後に取得した天気情報を比較し、変化があった場合にユーザーへ通知する機能を備えています。
 
 > ※ 本リポジトリは開発当時の成果物を紹介するものです。外部APIやクラウドサービスの稼働状況によっては、現在そのまま動作しない場合があります。
@@ -81,7 +79,7 @@ Firestoreのデータ構成を `users/{userToken}/trips/{tripId}` とし、旅�
 | リポジトリ | 役割 |
 | --- | --- |
 | [TripCast](https://github.com/Mobile-Programming-Team1/TripCast) | Androidアプリ・天気監視処理 |
-| [weather-api-backend](https://github.com/Mobile-Programming-Team1/weather-api-backend/blob/main/README.ja.md) | 天気・大気質・都市・推薦API、天気監視処理 |
+| [weather-api-backend](https://github.com/Mobile-Programming-Team1/weather-api-backend/blob/main/README.md) | 天気・大気質・都市・推薦API、天気監視処理 |
 | [Firebase](https://github.com/Mobile-Programming-Team1/Firebase/blob/feat/firebase/README.md) | Firestoreとローカル通知の初期実装 |
 | [tripcast-server](https://github.com/Mobile-Programming-Team1/tripcast-server) | チームで開発した旅行日程管理・監視用の別バックエンド |
 
